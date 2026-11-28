@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/portraitimage.tsx","./src/components/profilecard.tsx","./src/components/profiledetailview.tsx","./src/data/profiles.ts","./src/types/profile.ts","./src/utils/colorextractor.ts"],"version":"5.7.3"}
